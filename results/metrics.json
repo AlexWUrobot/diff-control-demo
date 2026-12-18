@@ -1,0 +1,45 @@
+{
+  "cosine": {
+    "Diffusion Policy": {
+      "rmse": 0.8504260182380676,
+      "success_rate": 0.0,
+      "execution_gap": 0.16136467456817627
+    },
+    "Diff-Control": {
+      "rmse": 0.663104236125946,
+      "success_rate": 0.01,
+      "execution_gap": 0.036217667162418365
+    }
+  },
+  "drum": {
+    "Diffusion Policy": {
+      "success_rate": 0.1,
+      "hit_histogram": {
+        "0": 38,
+        "1": 12,
+        "2": 16,
+        "3": 10,
+        "4": 13,
+        "5": 4,
+        "6": 1,
+        "7": 5,
+        "8": 1
+      },
+      "execution_gap": 0.07850274443626404
+    },
+    "Diff-Control": {
+      "success_rate": 0.29,
+      "hit_histogram": {
+        "0": 37,
+        "1": 5,
+        "2": 14,
+        "3": 29,
+        "4": 9,
+        "5": 1,
+        "6": 4,
+        "7": 1
+      },
+      "execution_gap": 0.025902053341269493
+    }
+  }
+}
